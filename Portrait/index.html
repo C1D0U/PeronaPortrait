@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PERSONAPORTRAIT — For You 💌</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- STAGE 1: Envelope -->
+  <div id="envelope-stage" style="opacity:1; visibility:visible;">
+    <div class="petals-bg" id="petalsBg"></div>
+
+    <div id="envelope-wrap">
+      <div id="envelope" onclick="openEnvelope()">
+        <div class="env-back"></div>
+        <div class="env-flap" id="envFlap"></div>
+        <div class="env-body">
+          <div class="env-letter-peek" id="letterPeek">
+            <span>Open Me 💌</span>
+          </div>
+        </div>
+        <div class="env-left"></div>
+        <div class="env-right"></div>
+        <div class="env-bottom"></div>
+        <div class="wax-seal" id="waxSeal">
+          <div class="seal-inner">♥</div>
+        </div>
+      </div>
+      <p class="tap-hint">tap the envelope</p>
+    </div>
+  </div>
+
+  <!-- STAGE 2: Letter to Althea -->
+  <div id="letter-stage">
+    <div class="letter-paper" id="letterPaper">
+      <div class="letter-inner">
+        <p class="letter-header">Dear Althea Perona,</p>
+        
+        <p class="letter-body">
+          I want you to know that you are stronger than you think. Every challenge you face is not a reflection of your weakness, but rather an opportunity to discover the incredible strength that already lives within you.
+        </p>
+
+        <p class="letter-body">
+          Whatever weighs on your heart right now—the doubts, the fears, the pain—they are temporary visitors, not permanent residents. You have overcome difficult moments before, and you will overcome this one too. Your resilience is beautiful, and it deserves to be celebrated.
+        </p>
+
+        <p class="letter-body">
+          Remember that it's okay to feel what you're feeling. It's okay to be human. But don't let this moment define your entire story. There are better chapters ahead of you, filled with joy, growth, and light. I promise you that.
+        </p>
+
+        <p class="letter-body">
+          You are worthy of love—especially your own love. Be gentle with yourself. Speak to yourself the way you would speak to someone you deeply care about. You deserve that kindness from yourself.
+        </p>
+
+        <p class="letter-body">
+          Take it one day at a time. One moment at a time if you have to. Progress isn't about giant leaps—it's about small steps forward. And you, my dear, are doing better than you realize.
+        </p>
+
+        <p class="letter-body">
+          I believe in you. Not because I have to, but because I can see the light in you that you might have forgotten was there. Let this be a reminder: you are loved, you are valued, and your existence matters.
+        </p>
+
+        <p class="letter-body">
+          Better days are coming. I truly believe that. And when they arrive, you'll look back on this moment and realize just how far you've come.
+        </p>
+
+        <div class="letter-footer">
+          <p class="letter-signature">With all my love and encouragement,</p>
+          <p class="letter-signature-name">Your Friend 💌</p>
+          <button id="continueBtn" onclick="transitionToMain()">Continue ♥</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 3: Main Valentine Page -->
+  <div id="main-stage">
+    <div class="portrait-bg" id="portraitBg"></div>
+    <div class="vignette"></div>
+    <div class="overlay-tint"></div>
+
+    <div class="main-content">
+      <div class="floating-hearts" id="floatingHearts"></div>
+
+      <div class="message-card" id="messageCard">
+        <div class="card-deco top-deco">✦ ✦ ✦</div>
+        <h1 class="main-title">Happy Valentine's</h1>
+        <div class="divider-line">
+          <span>❧</span>
+        </div>
+        <p class="main-poem">
+          In every word I find your face,<br/>
+          in every silence, your embrace.<br/>
+          No letter holds what my heart knows—<br/>
+          that you're the reason everything glows.
+        </p>
+        <div class="divider-line bottom">
+          <span>❧</span>
+        </div>
+        <p class="signature">with love, always 💌</p>
+        <div class="card-deco bottom-deco">✦ ✦ ✦</div>
+      </div>
+    </div>
+
+    <div class="music-bar" id="musicBar">
+      <div class="music-icon">♪</div>
+      <div class="music-info">
+        <span class="music-title">7 Years (Cover) — Jasmine Thompson</span>
+        <div class="music-wave">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+      <audio id="bgMusic" loop preload="metadata" crossorigin="anonymous">
+        <source src="music.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+
+    <!-- Toggle hint -->
+    <div id="toggleHint">click the card to hide it</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
